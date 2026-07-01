@@ -5,6 +5,7 @@
       "DOM.Iterable",
       "ES2022"
     ],
+    "noUncheckedSideEffectImports": false
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
