@@ -58,10 +58,12 @@ export default buildConfig({
   },
   db: sqliteD1Adapter({ binding: cloudflare.env.D1 }),
   logger: isProduction ? cloudflareLogger : undefined,
-  storage: [
+  plugins: [
     r2Storage({
+      collections: {
+        media: true,
+      },
       bucket: cloudflare.env.R2,
-      collections: { media: true },
     }),
   ],
 })
